@@ -1,0 +1,7 @@
+# In Machine Learning projects, artifacts means:
+
+# 📦 Files generated after training that are needed later for prediction or deployment.
+
+# They are NOT raw data.
+# They are NOT source code.
+# They are trained objects.
